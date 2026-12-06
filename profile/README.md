@@ -7,6 +7,10 @@ Welcome to the **Vitalitree** organization on GitHub. Vitalitree is a modern, ac
 
 [Product Page Link](https://vitalitree.vitalitree.workers.dev/)
 
+Demo Login and Password 
+Email: carlyrogers1@mailinator.com
+Password: Strong123!
+
 ## 🧭 Navigation & Work Tracking
 
 All active planning, backlogs, and roadmaps are organized centrally across our organization:
