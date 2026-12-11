@@ -7,9 +7,12 @@ Welcome to the **Vitalitree** organization on GitHub. Vitalitree is a modern, ac
 
 [Product Page Link](https://grove.vitalitree.workers.dev/)
 
-Demo Login and Password 
-Email: carlyrogers2@mailinator.com
-Password: Strong123!
+Two verified test accounts exist and are linked together in a shared Family Vault for demos. Both use the password **`Strong123!`**.
+
+| Persona             | Email                                    | Role (`users.role`) | Experience                     |
+| :------------------ | :--------------------------------------- | :------------------ | :----------------------------- |
+| **Carly Rogers**    | `carly.rogers@vitalitree.example.com`    | `caregiver`         | Full app (caregiver dashboard) |
+| **Patricia Rogers** | `patricia.rogers@vitalitree.example.com` | `patient`           | Simplified, large-text view    |
 
 ## 🧭 Navigation & Work Tracking
 
